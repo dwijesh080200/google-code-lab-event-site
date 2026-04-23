@@ -1,0 +1,262 @@
+:root {
+    --bg-color: #0d0e14;
+    --card-bg: rgba(30, 31, 46, 0.7);
+    --text-color: #f1f1f1;
+    --accent-color: #00e0ff;
+    --accent-secondary: #ff00c8;
+    --accent-glow: rgba(0, 224, 255, 0.3);
+    --muted-color: #8b8ea0;
+    --container-width: 900px;
+    --border-radius: 16px;
+    --transition: 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.background-decor {
+    position: fixed;
+    top: -10%;
+    right: -10%;
+    width: 50%;
+    height: 50%;
+    background: radial-gradient(circle, var(--accent-glow) 0%, transparent 70%);
+    z-index: -1;
+    pointer-events: none;
+}
+
+.background-decor::after {
+    content: '';
+    position: fixed;
+    bottom: -10%;
+    left: -10%;
+    width: 50%;
+    height: 50%;
+    background: radial-gradient(circle, rgba(255, 0, 200, 0.1) 0%, transparent 70%);
+    z-index: -1;
+}
+
+/* Header & Hero */
+header {
+    padding: 80px 0 40px;
+}
+
+.hero {
+    text-align: center;
+}
+
+.logo {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--accent-color);
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: var(--accent-secondary);
+}
+
+h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+    background: linear-gradient(135deg, #fff 0%, #a5a5a5 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    line-height: 1.1;
+}
+
+p {
+    color: var(--muted-color);
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto 40px;
+}
+
+/* Search Box */
+.search-box {
+    position: relative;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.search-box input {
+    width: 100%;
+    background: var(--card-bg);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 16px 24px 16px 50px;
+    border-radius: 50px;
+    color: white;
+    font-size: 1rem;
+    outline: none;
+    backdrop-filter: blur(10px);
+    transition: var(--transition);
+}
+
+.search-box input:focus {
+    border-color: var(--accent-color);
+    box-shadow: 0 0 20px var(--accent-glow);
+}
+
+.search-icon {
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0.5;
+}
+
+/* Schedule Section */
+.schedule-section {
+    padding: 60px 0 100px;
+}
+
+.section-title {
+    font-size: 1.8rem;
+    margin-bottom: 40px;
+    border-left: 4px solid var(--accent-color);
+    padding-left: 15px;
+}
+
+.schedule-list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* Talk Card */
+.talk-card {
+    background: var(--card-bg);
+    border-radius: var(--border-radius);
+    padding: 30px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    gap: 30px;
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+}
+
+.talk-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(255, 255, 255, 0.2);
+    background: rgba(40, 42, 60, 0.8);
+}
+
+.talk-card.break {
+    opacity: 0.7;
+    background: rgba(20, 20, 30, 0.5);
+    border-style: dashed;
+}
+
+.talk-card.break .time-slot {
+    color: var(--muted-color);
+}
+
+.time-slot {
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: 700;
+    color: var(--accent-color);
+    font-size: 1.1rem;
+}
+
+.duration {
+    display: block;
+    font-size: 0.8rem;
+    color: var(--muted-color);
+    margin-top: 5px;
+    font-weight: 400;
+}
+
+.talk-content h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.speakers {
+    color: var(--accent-secondary);
+    font-weight: 600;
+    margin-bottom: 15px;
+    font-size: 0.95rem;
+}
+
+.description {
+    color: var(--muted-color);
+    margin-bottom: 20px;
+    font-size: 1rem;
+}
+
+.categories {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.tag {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--muted-color);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.tag:hover {
+    background: var(--accent-color);
+    color: var(--bg-color);
+    border-color: var(--accent-color);
+}
+
+/* Footer */
+footer {
+    padding: 40px 0;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+footer p {
+    font-size: 0.9rem;
+}
+
+.loading {
+    text-align: center;
+    padding: 50px;
+    color: var(--muted-color);
+    font-style: italic;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    h1 { font-size: 2.5rem; }
+    .talk-card {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 20px;
+    }
+    .time-slot { margin-bottom: 10px; }
+}

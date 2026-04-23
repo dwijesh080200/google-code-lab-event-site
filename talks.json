@@ -1,0 +1,73 @@
+[
+  {
+    "id": 1,
+    "title": "Architecting the Future with WebAssembly",
+    "speakers": ["Alex Rivera", "Jordan Smith"],
+    "category": ["WebAssembly", "Performance", "C++"],
+    "startTime": "10:00 AM",
+    "endTime": "11:00 AM",
+    "duration": "1 hour",
+    "description": "Explore how WebAssembly is revolutionizing web performance and enabling complex applications to run at near-native speeds in the browser."
+  },
+  {
+    "id": 2,
+    "title": "Rust for System Reliability",
+    "speakers": ["Morgan Lee"],
+    "category": ["Rust", "Systems", "Safety"],
+    "startTime": "11:10 AM",
+    "endTime": "12:10 PM",
+    "duration": "1 hour",
+    "description": "Deep dive into memory safety and concurrency in Rust, and why it's becoming the top choice for building mission-critical systems."
+  },
+  {
+    "id": 3,
+    "title": "Scaling GraphQL at Enterprise Level",
+    "speakers": ["Casey Chen", "Jamie Taylor"],
+    "category": ["GraphQL", "API", "Scalability"],
+    "startTime": "12:20 PM",
+    "endTime": "1:20 PM",
+    "duration": "1 hour",
+    "description": "Learn the best practices and common pitfalls when implementing GraphQL in a large-scale microservices environment."
+  },
+  {
+    "id": 0,
+    "title": "Lunch Break",
+    "speakers": [],
+    "category": ["Break"],
+    "startTime": "1:20 PM",
+    "endTime": "2:20 PM",
+    "duration": "1 hour",
+    "description": "Networking and lunch break for all attendees.",
+    "isBreak": true
+  },
+  {
+    "id": 4,
+    "title": "AI-Driven Development Workflows",
+    "speakers": ["Riley Wang"],
+    "category": ["AI", "DevOps", "Productivity"],
+    "startTime": "2:20 PM",
+    "endTime": "3:20 PM",
+    "duration": "1 hour",
+    "description": "How to integrate AI agents and LLMs into your daily development cycle to boost productivity and code quality."
+  },
+  {
+    "id": 5,
+    "title": "The State of Cloud Native Security",
+    "speakers": ["Sam Patel"],
+    "category": ["Cloud", "Security", "Kubernetes"],
+    "startTime": "3:30 PM",
+    "endTime": "4:30 PM",
+    "duration": "1 hour",
+    "description": "A comprehensive look at securing your containerized workloads and zero-trust networking in modern cloud environments."
+  },
+  {
+    "id": 6,
+    "title": "Next-Gen Frontend with Hydration-Free Frameworks",
+    "speakers": ["Taylor Kim", "Skyler Davis"],
+    "category": ["Frontend", "Performance", "JavaScript"],
+    "startTime": "4:40 PM",
+    "endTime": "5:40 PM",
+    "duration": "1 hour",
+    "description": "Diving into Qwik, Astro, and the move towards resumability to eliminate the 'hydration tax' on modern web apps."
+  }
+]
